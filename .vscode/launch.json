@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "CoolRoute Tokyo (Android 模拟器)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": []
+    },
+    {
+      "name": "CoolRoute Tokyo (Flutter 测试)",
+      "request": "launch",
+      "type": "dart",
+      "program": "test/widget_test.dart",
+      "args": []
+    }
+  ],
+  "compounds": []
+}
